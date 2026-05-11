@@ -1,0 +1,11 @@
+# .npmignore
+node_modules/
+.git/
+.github/
+tests/
+.env
+.DS_Store
+*.log
+coverage/
+.vscode/
+.idea/

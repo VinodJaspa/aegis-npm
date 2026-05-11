@@ -1,0 +1,18 @@
+# Ignore node_modules (Standard for JS/TS)
+node_modules/
+
+# Ignore environment variables (Sensitive data)
+.env
+*.local
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
+
+# Ignore build output folders
+dist/
+build/
+out/
+
+# Ignore log files
+*.log

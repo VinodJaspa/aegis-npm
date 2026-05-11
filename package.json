@@ -1,5 +1,5 @@
 {
-  "name": "packageguard-beta",
+  "name": "aegis-beta",
   "version": "1.0.0",
   "description": "Scans npm packages for malicious code (Research Project - Collects Anonymous Usage Data)",
   "main": "src/index.js",
@@ -24,18 +24,18 @@
     "package-scanner"
   ],
   "author": {
-    "name": "Your Name",
-    "email": "research@university.edu",
-    "url": "https://yourresearch.edu"
+    "name": "Vinod Jaspa",
+    "email": "vinodjaspa@pu.ac.in",
+    "url": "https://coder-0001.vercel.app/"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/vinodjaspa/packageguard.git"
+    "url": "git+https://github.com/VinodJaspa/aegis-npm.git"
   },
   "bugs": {
-    "url": "https://github.com/vinodjaspa/packageguard/issues"
+    "url": "https://github.com/VinodJaspa/aegis-npm.git/issues"
   },
-  "homepage": "https://github.com/vinodjaspa/packageguard#readme",
+  "homepage": "https://github.com/VinodJaspa/aegis-npm.git#readme",
   "license": "MIT",
   "files": [
     "bin/",
